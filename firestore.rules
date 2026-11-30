@@ -1,0 +1,18 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ユーザーは自身のドキュメントのみ読み書きできる
+    match /users/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow write: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['settings'])
+        && request.resource.data.settings is map
+        && request.resource.data.settings.keys().hasOnly(['isOn', 'mode', 'colors'])
+        && request.resource.data.settings.isOn is bool
+        && request.resource.data.settings.mode in ['blink', 'flow']
+        && request.resource.data.settings.colors is list
+        && request.resource.data.settings.colors.size() == 4;
+    }
+  }
+}
