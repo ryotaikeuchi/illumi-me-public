@@ -16,7 +16,7 @@
 
 .label {
   font-weight: bold;
-  margin-bottom: 0.4rem;
+  margin: 0 0 0.4rem 0;
   font-size: 0.9rem;
 }
 
@@ -44,11 +44,11 @@
 
 /* ボタンのアクティブ状態 */
 .button.active {
-  background-color: #FFD700; /* アクティブ時は黄色系 */
+  background-color: #ffd700; /* アクティブ時は黄色系 */
   color: #333333; /* アクティブ時は黒系 */
 }
 
 /* 最初のボタンの右側にボーダー */
 .flexRow > .button:first-child {
-    border-right: 1px solid #999999;
+  border-right: 1px solid #999999;
 }

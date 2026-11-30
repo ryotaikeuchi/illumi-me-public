@@ -2,7 +2,6 @@
 .sectionTitle {
   font-size: 1.15rem;
   font-weight: bold;
-  margin-bottom: 0.5rem;
+  margin: 0 0 0.5rem 0;
   padding-bottom: 0.25rem;
-  /* border-bottom など、必要に応じて追加 */
 }

@@ -24,14 +24,15 @@
 .toggleTrack {
   width: 3.2rem;
   height: 1.6rem;
-  background-color: #444444; /* オフは黒系 */
+  background-color: #6b7280; /* オフ時は行背景(#444)と区別できるグレー */
   border-radius: 1rem;
   position: relative;
   transition: all 0.3s ease;
+  flex-shrink: 0;
 }
 
 .toggleTrack.on {
-  background-color: #FFD700; /* オンは黄色系 */
+  background-color: #ffd700; /* オンは黄色系 */
   box-shadow: 0 0 12px rgba(255, 215, 0, 0.6);
 }
 
@@ -44,7 +45,7 @@
   top: 0.15rem;
   left: 0.15rem; /* オフの位置 */
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .toggleTrack.on .toggleThumb {
